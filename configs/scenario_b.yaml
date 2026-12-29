@@ -1,0 +1,16 @@
+name: scenario_b
+map_size_m: 3000.0
+num_uavs: 3
+num_devices: 60
+horizon_s: 3000.0
+energy_budgets_kj: [600.0, 400.0, 200.0]
+num_episodes: 75000
+eval_episodes_per_seed: 100
+num_seeds: 10
+use_ct_gae: true
+use_hetgat: true
+use_tbhpo: true
+use_ebgossip: true
+use_buffer_lock: true
+use_piea: true
+num_adversaries: 0

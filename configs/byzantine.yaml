@@ -1,0 +1,16 @@
+name: byzantine_M4_K60
+map_size_m: 3000.0
+num_uavs: 4
+num_devices: 60
+horizon_s: 3000.0
+energy_budgets_kj: [500.0, 500.0, 500.0, 500.0]
+num_adversaries: 1
+attack_mode: combined  # phantom | dropout | combined | stealth
+stealth_discrepancy: 0.15
+security:
+  d_u2u_m: 200.0
+  t_lock_max_s: 180.0
+  chi_th: 0.5
+  eta_trust: 5.0
+  eps_tol: 0.08
+  delta_v_m_s: 2.0

@@ -1,0 +1,46 @@
+[build-system]
+requires = ["setuptools>=68.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "bastion-gat"
+version = "1.0.0"
+description = "Trust-Scaled Bipartite Graph Attention and Hybrid Gossip for Scalable Swarm Trajectory Planning in Contested Aerial Networks"
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.10"
+authors = [
+  { name = "Seyed Hossein Ahmadpanah", email = "sh.ahmadpanah@comp.ui.ac.ir" },
+  { name = "AhmadReza Montazerolghaem", email = "a.montazerolghaem@comp.ui.ac.ir" },
+]
+keywords = [
+  "age-of-information",
+  "asynchronous-marl",
+  "byzantine-resilience",
+  "graph-attention-network",
+  "uav-swarm",
+  "reinforcement-learning",
+]
+dependencies = [
+  "numpy>=1.24",
+  "scipy>=1.11",
+  "torch>=2.2",
+  "pyyaml>=6.0",
+]
+
+[project.optional-dependencies]
+dev = [
+  "pytest>=7.4",
+  "ruff>=0.4",
+]
+
+[tool.setuptools.packages.find]
+include = ["bastion_gat*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q"
+
+[tool.ruff]
+line-length = 110
+target-version = "py310"
